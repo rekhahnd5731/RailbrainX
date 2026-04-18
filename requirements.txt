@@ -1,0 +1,18 @@
+# RailbrainX — Python Requirements
+# No external packages required!
+# The launcher uses only Python standard library modules:
+#
+#   http.server      — Static file server
+#   socketserver     — TCP socket handling
+#   webbrowser       — Auto-open browser
+#   threading        — Background server thread
+#   socket           — Port detection
+#   pathlib          — Cross-platform paths
+#   os, sys, time    — System utilities
+#
+# Python 3.7+ required (3.10+ recommended)
+#
+# Optional — only needed if you extend the backend with async features:
+# aiohttp>=3.9.0
+# uvicorn>=0.27.0
+# fastapi>=0.110.0
